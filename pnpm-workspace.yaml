@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  - lecodes-cli@2.14.9
+  - lecodes-sdk@2.14.9

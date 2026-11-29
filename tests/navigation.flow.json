@@ -1,0 +1,18 @@
+{
+  "name": "Навигация: кабинет, курсы и модули",
+  "width": 390,
+  "height": 844,
+  "steps": [
+    { "expect": { "text": "Личный кабинет" } },
+    { "tap": "open-catalog", "expect": { "text": "Каталог курсов" } },
+    { "tap": "course-product-basics", "expect": { "text": "Модули курса", "node": "module-discovery" } },
+    { "tap": "back-to-courses", "expect": { "text": "Каталог курсов" } },
+    { "tap": "course-typescript-start", "expect": { "node": "module-sdk-ui" } },
+    { "tap": "back-to-courses", "expect": { "text": "Каталог курсов" } },
+    { "tap": "tab-modules", "expect": { "text": "Все модули" } },
+    { "tap": "modules-product-basics", "expect": { "node": "module-metrics" } },
+    { "tap": "back-to-courses", "expect": { "text": "Все модули" } },
+    { "tap": "tab-account", "expect": { "text": "Личный кабинет" } },
+    { "tap": "open-modules", "expect": { "text": "Все модули" } }
+  ]
+}

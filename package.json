@@ -1,0 +1,25 @@
+{
+  "name": "prodaktika-lecodes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Учебное приложение на TypeScript и LeCodes SDK",
+  "scripts": {
+    "dev": "lecodes dev --entry main.ts",
+    "dev:web": "lecodes web dev --entry main.ts --port 4488",
+    "dev:player": "lecodes dev --web --entry main.ts",
+    "dev:desktop": "lecodes dev --desktop --entry main.ts",
+    "build": "node -e \"require('node:fs').mkdirSync('dist', { recursive: true })\" && lecodes compile --entry main.ts -o dist/app.js",
+    "sdk:types": "lecodes init .",
+    "typecheck": "tsc --noEmit",
+    "test": "lecodes test",
+    "render": "lecodes render --png preview.png"
+  },
+  "devDependencies": {
+    "inter-ui": "3.19.3",
+    "lecodes-cli": "2.14.9",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

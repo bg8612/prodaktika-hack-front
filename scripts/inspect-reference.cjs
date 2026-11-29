@@ -1,0 +1,10 @@
+const fs = require('fs');
+const o = JSON.parse(fs.readFileSync('reference/figma-scan-2026-11-28T08-28-07-082Z.json'));
+console.log('visual keys', Object.keys(o.visualSnapshot));
+console.log(JSON.stringify(o.visualSnapshot).slice(0,6000));
+const nodes=Object.values(o.rawSnapshot.nodes);
+console.log('types',Object.fromEntries([...new Set(nodes.map(n=>n.type))].map(t=>[t,nodes.filter(n=>n.type===t).length])));
+console.log('TEXT',JSON.stringify(nodes.find(n=>n.type==='TEXT')).slice(0,6000));
+const h=fs.readFileSync('C:/Users/Александр/Downloads/ITMO STARS - конкурс проектов для поступления в ИТМО без 300 баллов ЕГЭ.html','utf8');
+console.log('HTML',h.slice(0,1200));
+console.log('resources',[...h.matchAll(/(?:src|href)=["']([^"']+)/g)].map(m=>m[1]).filter(x=>!x.startsWith('#')).slice(0,100));

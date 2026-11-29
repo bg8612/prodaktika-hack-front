@@ -1,0 +1,7 @@
+node_modules/
+dist/
+preview.png
+tests/.artifacts/
+
+# LeCodes per-checkout state (generated types + sync cursor) — not source
+.lecodes/

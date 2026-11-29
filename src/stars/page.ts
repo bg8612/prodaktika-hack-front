@@ -1,0 +1,1 @@
+export { createStarsScreen } from './responsive'
